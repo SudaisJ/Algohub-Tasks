@@ -1,0 +1,6 @@
+# Ignore these folders/files anywhere in the repository
+**/venv/
+**/.streamlit/
+**/__pycache__/
+**/*.pyc
+.env
