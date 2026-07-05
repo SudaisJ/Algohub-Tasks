@@ -6,8 +6,7 @@
 A Streamlit web application that demonstrates the impact of prompt engineering by comparing how the `gemini-2.5-flash` model responds to vague versus highly specific instructions. 
 
 ## 🚀 Deployment & Demo
-* **Live App URL:** `[Paste Streamlit URL here after deployment]`
-* **Demo Video:** `[Paste YouTube/Drive link here]`
+* **Live App URL:** `https://algohu-task01-prompting.streamlit.app/`
 
 ---
 
@@ -16,7 +15,7 @@ A Streamlit web application that demonstrates the impact of prompt engineering b
 Follow these steps to run the application locally.
 
 **1. Clone the repository:**
-`git clone [Paste your GitHub repo URL here]`
+`git clone https://github.com/SudaisJ/Algohub-Tasks.git`
 `cd Task01`
 
 **2. Create and activate a virtual environment:**
@@ -51,12 +50,6 @@ To test the playground, paste the following prompts into their respective boxes:
 
 *Expected Output:* A structured, modular script with database initialization, routing, JSON formatting, and clear developer comments.
 
----
-
-## 📸 Results & Screenshots
-
-![App Screenshot](screenshot.png) 
-*Caption: Side-by-side comparison of the Gemini model processing the basic vs. specific prompt.*
 
 ---
 
